@@ -2,6 +2,8 @@
 
 2022 개정 교육과정 중학교 2학년 과학 1단원 **물질의 특성**을 위한 정적 웹 학습 자료입니다. 외부 프레임워크나 서버 없이 HTML, CSS, JavaScript만 사용하므로 GitHub Pages에 바로 배포할 수 있습니다.
 
+**배포 사이트:** https://totoromaum.github.io/matter-lab-middle-school-science/
+
 ## 구성
 
 - 물질의 특성과 순물질·혼합물 분류
